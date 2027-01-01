@@ -47,6 +47,3 @@ Website yang saya buat menggunakan HTML5 semantik, CSS3 (file terpisah `style.cs
 <img src="screenshot-mobile3.jpeg" alt="Tampilan Mobile 3" width="180" />
 <img src="screenshot-mobile4.jpeg" alt="Tampilan Mobile 4" width="180" />
 <img src="screenshot-mobile5.jpeg" alt="Tampilan Mobile 5" width="180" />
-
-## Cara Menjalankan
-Buka tautan Live Demo di https://usmanbqr.github.io/portofolio/
