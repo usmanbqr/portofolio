@@ -9,11 +9,11 @@ Website yang saya buat menggunakan HTML5 semantik, CSS3 (file terpisah `style.cs
 - **Live Demo:** https://usmanbqr.github.io/portofolio/
 
 ## Struktur Halaman
-- **Header & Navigasi (`<header>`, `<nav>`):** Logo dua warna, menu navigasi responsif, dan tombol pengubah tema.
+- **Header & Navigasi (`<header>`, `<nav>`):** Logo dua warna, menu navigasi, dan tombol pengubah tema.
 - **Hero Section (`#beranda`):** Perkenalan singkat, foto profil (`fotoku.jpeg`), dan dua tombol CTA (*Hubungi Saya* & *Lihat Portofolio*).
-- **Keunggulan & Kemampuan (`#keunggulan`):** 3 kartu keterampilan teknis dan sikap kerja (*Hardware & Jaringan*, *Disiplin & Tanggung Jawab*, serta *Kerja Keras & Kerja Tim*).
-- **Portofolio & Pengalaman / Social Proof (`#portofolio`):** 6 kartu pengalaman dan proyek (PKL Hardware, Lomba Jaringan Komputer, Kasir & Cek Stok Petshop, PMR, Aplikasi Bankir Sampah Python/Supabase, dan Proyek Robotik).
-- **Hubungi Saya (`#kontak`):** Formulir kontak interaktif beserta kartu **Kontak Langsung** (tautan eksternal ke Instagram `@usmanza23`, Gmail, dan WhatsApp).
+- **Keunggulan & Kemampuan (`#keunggulan`):** 3 kartu keterampilan teknis dan sikap kerja.
+- **Portofolio & Pengalaman / Social Proof (`#portofolio`):** 6 kartu pengalaman dan proyek.
+- **Hubungi Saya (`#kontak`):** Formulir kontak interaktif beserta kartu **Kontak Langsung**.
 - **Footer (`<footer>`):** Informasi hak cipta situs.
 
 ## Syarat Teknis
