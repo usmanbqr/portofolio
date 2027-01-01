@@ -1,6 +1,6 @@
 # Portofolio Usman
 
-Website *landing page* portofolio pribadi **Usman Baqri Danadiyaksa** yang dibuat menggunakan HTML5 semantik, CSS3 (file terpisah `style.css`), dan JavaScript murni (*frontend* tanpa *backend*/database).
+Website yang saya buat menggunakan HTML5 semantik, CSS3 (file terpisah `style.css`), dan JavaScript murni (*frontend* tanpa *backend*/database).
 
 ## Identitas
 - **Nama:** Usman Baqri Danadiyaksa
@@ -16,10 +16,9 @@ Website *landing page* portofolio pribadi **Usman Baqri Danadiyaksa** yang dibua
 - **Hubungi Saya (`#kontak`):** Formulir kontak interaktif beserta kartu **Kontak Langsung** (tautan eksternal ke Instagram `@usmanza23`, Gmail, dan WhatsApp).
 - **Footer (`<footer>`):** Informasi hak cipta situs.
 
-## Teknologi & Syarat Teknis
+## Syarat Teknis
 - **HTML5 Semantik:** Menggunakan elemen `header`, `nav`, `main`, `section`, `article`, dan `footer`, lengkap dengan atribut `alt`, `aria-label`, dan `aria-hidden` pada elemen pendukung.
 - **CSS3 (`style.css`):** Tata letak *Grid* dan *Flexbox* responsif untuk layar *desktop* (±1280 px) dan *mobile* (±375 px) tanpa *overflow* horizontal, dengan tema merah-hitam (gelap) dan putih-merah (terang).
-- **JavaScript Murni:** Berjalan langsung di sisi browser tanpa *framework*, *database*, maupun `node_modules`.
 
 ## Fitur Interaktif (JavaScript)
 - **Mode Gelap / Terang:** Tombol pengubah tema antara mode gelap (merah-hitam) dan mode terang (putih-merah).
