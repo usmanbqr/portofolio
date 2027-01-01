@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Usman</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container navbar">
+      <a href="#beranda" class="logo">Porto<span>folio</span></a>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#keunggulan">Keunggulan</a></li>
+          <li><a href="#portofolio">Portofolio</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button type="button" class="btn-icon" id="themeToggle" aria-label="Ganti tema">Mode Terang</button>
+          <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Buka menu">&#9776;</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda">
+      <div class="container hero">
+        <div>
+          <h1>Halo, saya <span>Usman Baqri Danadiyaksa</span></h1>
+          <p>Berpengalaman di bidang hardware, jaringan, dan pengembangan web—mengutamakan kerapian kerja, ketelitian, dan kerja sama tim.</p>
+          <div class="hero-buttons">
+            <a href="#kontak" class="btn btn-primary">Hubungi Saya</a>
+            <a href="#portofolio" class="btn btn-outline">Lihat Portofolio</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="fotoku.jpeg" alt="Foto profil Usman Baqri Danadiyaksa">
+        </div>
+      </div>
+    </section>
+
+    <section id="keunggulan" class="section-alt">
+      <div class="container">
+        <div class="section-title">
+          <h2>Keunggulan & Kemampuan</h2>
+          <p>Keterampilan teknis dan sikap kerja yang saya terapkan dalam setiap tugas maupun proyek.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Hardware & Jaringan</h3>
+            <p>Terbiasa membongkar pasang, merakit, merawat, dan memperbaiki perangkat keras komputer dari pengalaman PKL, disertai dasar jaringan SMK TKJ.</p>
+          </article>
+          <article class="card">
+            <h3>Disiplin & Tanggung Jawab</h3>
+            <p>Konsisten menjaga ketepatan waktu, mematuhi prosedur kerja, serta bertanggung jawab menyelesaikan setiap tugas maupun proyek hingga tuntas.</p>
+          </article>
+          <article class="card">
+            <h3>Kerja Keras & Kerja Tim</h3>
+            <p>Terlatih tekun, teliti terhadap data, serta mudah berkoordinasi dalam tim melalui pengalaman kerja paruh waktu, PMR, dan lomba jaringan.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="portofolio">
+      <div class="container">
+        <div class="section-title">
+          <h2>Portofolio & Pengalaman</h2>
+          <p>Pengalaman PKL, kerja paruh waktu, lomba, organisasi sekolah, serta proyek perkuliahan.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <span class="project-tag">PKL • Hardware</span>
+            <h3>Pengalaman PKL Hardware</h3>
+            <p>Praktik kerja lapangan menangani perakitan, perawatan rutin, pembongkaran, serta troubleshooting perangkat keras komputer.</p>
+          </article>
+          <article class="card">
+            <span class="project-tag">TKJ • Jaringan</span>
+            <h3>Lomba Jaringan Komputer</h3>
+            <p>Mengikuti kompetisi bidang jaringan dengan latihan konfigurasi topologi, pengkabelan LAN, pengaturan dasar perangkat, dan pemecahan masalah koneksi.</p>
+          </article>
+          <article class="card">
+            <span class="project-tag">Kerja Paruh Waktu</span>
+            <h3>Kasir & Cek Stok Petshop</h3>
+            <p>Bekerja paruh waktu menangani transaksi kasir, pengecekan stok barang pakan kucing serta ikan hias, dan pelayanan pelanggan dengan teliti.</p>
+          </article>
+          <article class="card">
+            <span class="project-tag">Organisasi • PMR</span>
+            <h3>Kegiatan Palang Merah Remaja</h3>
+            <p>Berpartisipasi sebagai anggota PMR dalam kegiatan kepalangmerahan, latihan pertolongan pertama, serta koordinasi tim saat bertugas di acara sekolah.</p>
+          </article>
+          <article class="card">
+            <span class="project-tag">Python • Supabase</span>
+            <h3>Aplikasi Bankir Sampah</h3>
+            <p>Proyek aplikasi desktop menggunakan Tkinter untuk pencatatan data nasabah, transaksi setoran dan penarikan, serta rekap kas berbasis basis data.</p>
+          </article>
+          <article class="card">
+            <span class="project-tag">Robotik • Hardware</span>
+            <h3>Proyek Robotik</h3>
+            <p>Mengikuti kegiatan dan eksplorasi robotik yang mencakup perakitan rangkaian elektronika, pengujian komponen, serta pemrograman dasar pengendali perangkat.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section-alt">
+      <div class="container">
+        <div class="section-title">
+          <h2>Hubungi Saya</h2>
+          <p>Kirim pesan melalui formulir atau hubungi saya langsung lewat media sosial di samping.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="form-wrapper">
+            <form id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan nama Anda">
+                <div class="error-msg" id="errorNama"></div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="contoh@gmail.com">
+                <div class="error-msg" id="errorEmail"></div>
+              </div>
+              <div class="form-group">
+                <label for="pesan">Pesan</label>
+                <textarea id="pesan" name="pesan" placeholder="Tulis pesan atau keperluan Anda..."></textarea>
+                <div class="error-msg" id="errorPesan"></div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Kirim Pesan</button>
+              <div class="error-box" id="errorBox"></div>
+              <div class="success-box" id="successMsg">Terima kasih! Pesan Anda berhasil dikirim.</div>
+            </form>
+          </div>
+
+          <div class="contact-info">
+            <h3>Kontak Saya</h3>
+            <p class="contact-desc">Klik tombol di bawah untuk langsung terhubung dengan saya.</p>
+
+            <div class="social-list">
+              <a href="https://www.instagram.com/usmanza23/" target="_blank" rel="noopener noreferrer" class="social-item">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+                <div>
+                  <strong>Instagram</strong>
+                  <span>@usmanza23</span>
+                </div>
+              </a>
+
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=usmanbaqridanadiyaksa@gmail.com&su=Halo%20Usman%20-%20Tanya%20Portofolio&body=Halo%20Usman%2C%0A%0ASaya%20telah%20melihat%20portofolio%20Anda%20dan%20ingin%20berdiskusi%20lebih%20lanjut." target="_blank" rel="noopener noreferrer" class="social-item">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <div>
+                  <strong>Gmail</strong>
+                  <span>usmanbaqridanadiyaksa@gmail.com</span>
+                </div>
+              </a>
+
+             <a href="https://wa.me/6281225418529?text=Halo%20Usman%2C%20saya%20telah%20melihat%20portofolio%20Anda%20dan%20ingin%20berdiskusi%20lebih%20lanjut." target="_blank" rel="noopener noreferrer" class="social-item">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+                </svg>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <span>+62 812-2541-8529</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <p>&copy; 2026 Usman Baqri Danadiyaksa.</p>
+    </div>
+  </footer>
+
+  <script>
+    // saya sengaja kasih beberapa command untuk saya pelajari soalnya saya belum terlalu memahami js
+    // 1. Inisialisasi elemen DOM
+    const themeToggle = document.getElementById("themeToggle");
+    const hamburgerBtn = document.getElementById("hamburgerBtn");
+    const navLinks = document.getElementById("navLinks");
+    const contactForm = document.getElementById("contactForm");
+
+    // 2. Daftar domain email yang sering salah ketik (typo)
+    const typoDomains = {
+      "gmial.com": "gmail.com",
+      "gamil.com": "gmail.com",
+      "gmai.com": "gmail.com",
+      "gmail.con": "gmail.com",
+      "gmail.co": "gmail.com",
+      "yaho.com": "yahoo.com",
+      "yahoo.con": "yahoo.com",
+      "outlok.com": "outlook.com",
+      "hotmial.com": "hotmail.com"
+    };
+
+    // 3. Fitur Mode Gelap / Terang
+    themeToggle.addEventListener("click", () => {
+      document.body.classList.toggle("light");
+      themeToggle.textContent = document.body.classList.contains("light") ? "Mode Gelap" : "Mode Terang";
+    });
+
+    // 4. Fitur Hamburger Menu (buka/tutup menu di layar mobile)
+    hamburgerBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("open");
+    });
+
+    // Menutup hamburger menu otomatis setelah salah satu link diklik
+    navLinks.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+      });
+    });
+
+    // 5. Fitur Validasi Form Kontak & Deteksi Typo
+    contactForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const namaInput = document.getElementById("nama");
+      const emailInput = document.getElementById("email");
+      const pesanInput = document.getElementById("pesan");
+
+      const errorNama = document.getElementById("errorNama");
+      const errorEmail = document.getElementById("errorEmail");
+      const errorPesan = document.getElementById("errorPesan");
+      const errorBox = document.getElementById("errorBox");
+      const successMsg = document.getElementById("successMsg");
+
+      const nama = namaInput.value.trim();
+      const email = emailInput.value.trim();
+      const pesan = pesanInput.value.trim();
+
+      // Reset pesan error & sukses sebelum pengecekan ulang
+      errorNama.textContent = "";
+      errorEmail.textContent = "";
+      errorPesan.textContent = "";
+      errorBox.style.display = "none";
+      successMsg.style.display = "none";
+      namaInput.classList.remove("input-error");
+      emailInput.classList.remove("input-error");
+      pesanInput.classList.remove("input-error");
+
+      let valid = true;
+
+      // Validasi input Nama
+      if (nama.length < 3) {
+        errorNama.textContent = "Peringatan: Nama minimal 3 karakter.";
+        namaInput.classList.add("input-error");
+        valid = false;
+      } else if (/\d/.test(nama)) {
+        errorNama.textContent = "Peringatan typo: Nama tidak boleh mengandung angka.";
+        namaInput.classList.add("input-error");
+        valid = false;
+      }
+
+      // Validasi format & typo domain Email
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        errorEmail.textContent = "Peringatan: Format alamat email tidak valid.";
+        emailInput.classList.add("input-error");
+        valid = false;
+      } else {
+        const domain = email.split("@")[1].toLowerCase();
+        if (typoDomains[domain]) {
+          errorEmail.textContent = `Peringatan typo: Mungkin maksud Anda @${typoDomains[domain]}?`;
+          emailInput.classList.add("input-error");
+          valid = false;
+        }
+      }
+
+      // Validasi panjang Pesan
+      if (pesan.length < 10) {
+        errorPesan.textContent = "Peringatan: Pesan minimal 10 karakter.";
+        pesanInput.classList.add("input-error");
+        valid = false;
+      }
+
+      // Tampilkan peringatan jika ada input yang salah
+      if (!valid) {
+        errorBox.textContent = "Terdapat kesalahan input atau typo. Silakan periksa kolom berwarna merah.";
+        errorBox.style.display = "block";
+        return;
+      }
+
+      // Tampilkan notifikasi berhasil dan kosongkan form
+      successMsg.style.display = "block";
+      contactForm.reset();
+    });
+  </script>
+</body>
+</html>
