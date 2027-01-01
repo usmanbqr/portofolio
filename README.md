@@ -50,5 +50,4 @@ Website *landing page* portofolio pribadi **Usman Baqri Danadiyaksa** yang dibua
 <img src="screenshot-mobile5.jpeg" alt="Tampilan Mobile 5" width="180" />
 
 ## Cara Menjalankan
-1. Buka tautan Live Demo di https://usmanbqr.github.io/portofolio/, **atau**
-2. Unduh/clone repositori ini (`https://github.com/usmanbqr/portofolio`), pastikan `index.html`, `style.css`, dan `fotoku.jpeg` berada dalam satu folder yang sama, lalu buka `index.html` langsung di browser.
+Buka tautan Live Demo di https://usmanbqr.github.io/portofolio/
